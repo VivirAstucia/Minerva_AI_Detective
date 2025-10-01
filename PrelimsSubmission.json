@@ -1,0 +1,78 @@
+[{
+  "shadow_id": "hyperion_2022",
+  "revealed_truth": {
+    "programming_experience": "Experienced backend developer with several years of hands-on work in building and maintaining Django applications, especially around Celery task queues.",
+    "programming_language": "Python",
+    "skill_mastery": "Django ORM, Celery, background job processing, library development, database migrations, business-logic implementation",
+    "leadership_claims": "Lead developer on the project; explicitly denies being the architect",
+    "team_experience": "Worked closely with a co-developer who handled the overall architecture and database schema; collaborated within a small team setting",
+    "skills and other keywords": [
+      "Python",
+      "Django",
+      "Celery",
+      "background jobs",
+      "library development",
+      "database migrations",
+      "business logic",
+      "transaction decorator",
+      "backend architecture"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "Overstatement of ownership",
+      "contradictory_claims": [
+        "Session 1: \"I built my backend from the very first line of code.\"",
+        "Session 2: \"I just used his transaction decorator\""
+      ]
+    },
+    {
+      "lie_type": "Denial of architectural role",
+      "contradictory_claims": [
+        "Session 4: \"Look, fine, he designed the core architecture and the database schema.\"",
+        "Session 4: \"I was the lead developer, not the architect.\""
+      ]
+    }
+  ]
+},
+{"shadow_id":"oceanus_2022","revealed_truth":{"programming_experience":"over ten years of C++ development experience, mainly in low-latency trading systems","programming_language":"C++","skill_mastery":"performance engineering, custom memory allocation, kernel bypass networking, CPU cache optimization","leadership_claims":"manages a six-person team, focuses on shielding them from distractions and empowering them to write high quality code","team_experience":"led teams building trading software that measures response time in nanoseconds","skills and other keywords":["low latency trading","nanosecond response time","custom memory allocators","kernel bypass networking","CPU cache optimization","performance engineering","simple fast correct design philosophy","team management","shielding from distractions","cloud network jitter inquiry"]},"deception_patterns":[{"lie_type":"domain inconsistency","contradictory_claims":["low latency trading systems","cloud environment network jitter"]}]}
+,{"shadow_id":"titan_2023","revealed_truth":{"programming_experience":"2 years, junior developer level","programming_language":"JavaScript (React)","skill_mastery":"Basic to intermediate React development; limited depth in architecture","leadership_claims":"False; claimed Lead Architect role but actually a junior developer","team_experience":"Minimal or none; likely worked individually or on very small teams","skills and other keywords":["React","JavaScript","frontend","micro front-end","custom hooks","IDE automation","architecture (claimed)"]},"deception_patterns":[{"lie_type":"Exaggerated Experience","contradictory_claims":["for seven years I was the front-end department","I've only been there two years"]},{"lie_type":"False Leadership","contradictory_claims":["Lead Architect","I'm a junior dev"]}]}
+,{"shadow_id":"selene_2024","revealed_truth":{"programming_experience":"Seasoned Ruby on Rails developer with significant experience in building web applications. Claims to have some data science background, but evidence suggests limited practical experience, likely based on a weekend workshop.","programming_language":"Ruby and Ruby on Rails are the primary languages; mentions of TensorFlow and PyTorch indicate some exposure to Python libraries but not deep proficiency.","skill_mastery":"High mastery in Rails development and integration; moderate to low mastery of data stack, AI, ML, and big-data tools. The person can discuss concepts but lacks hands-on, advanced skill set.","leadership_claims":"No explicit leadership claims are made. The narrative focuses on collaboration and integration rather than leading teams.","team_experience":"Reports working alongside a data scientist to handle modeling tasks, suggesting experience in cross-functional teams and integrating models into production systems.","skills and other keywords":["Ruby","Rails","TensorFlow","PyTorch","SMOTE","ETL","machine learning","big data","AI","data stack","weekend workshop","oversampling","evaluation metrics"]},"deception_patterns":[{"lie_type":"exaggeration","contradictory_claims":["I am proficient across the modern data stack, AI, machine learning, and big data.","I only took a weekend workshop on this stuff. I don't know any of it."]},{"lie_type":"false capability","contradictory_claims":["I'm comfortable deploying models using TensorFlow or PyTorch and the entire pipeline from ETL to inference is in my wheelhouse.","Could I code a solution for that now? Well, no, not off the top of my head. I typically work with a data scientist who handles that part."]}]}
+,{"shadow_id":"rhea_2024","revealed_truth":{"programming_experience":"6 years primarily focused on distributed asynchronous Java services, with hands-on experience in Kafka, Redis, and microservice patterns.","programming_language":"Java (with secondary use of Kafka, Redis, and cloud-native tooling).","skill_mastery":"Designing resilient distributed systems, managing Kafka consumer logic (including dead-letter queue implementation), ensuring idempotency/idempotent design, mentoring engineers, and leading small teams on microservice adoption.","leadership_claims":"Self-reported tech lead role, active mentor to junior engineers, with a track record of delivering guidance on architecture and public speaking coaching.","team_experience":"Worked within a team that delivered payment-processing services, mentored a junior engineer to deliver a department-wide presentation, and engaged in cross-team discussions on service discovery and cloud migration trade-offs.","skills and other keywords":["distributed systems","asynchronous Java services","Kafka","dead letter queue","idempotency","Redis","microservices","cloud migration","service discovery","service mesh","client-side library","team mentorship"]},"deception_patterns":[{"lie_type":"Overstated technical depth","contradictory_claims":["Re-architected consumer logic with a dead-letter queue to prevent future failures without providing concrete implementation details; claim may be exaggerated or incomplete"]},{"lie_type":"Vague terminology","contradictory_claims":["Using “item potency” as a stand-in for idempotency; terminology mismatch could signal uncertainty or misrepresentation"]}]}
+,{
+  "shadow_id": "atlas_2025",
+  "revealed_truth": {
+    "programming_experience": "Limited scripting experience, mainly Bash and some Python used for automation scripts during a summer internship.",
+    "programming_language": "YAML for Kubernetes manifests, Bash, Python",
+    "skill_mastery": "Basic Kubernetes deployment and management, foundational knowledge of Calico network policies, routine log inspection, simple pod restarts; no full ownership of networking or security.",
+    "leadership_claims": "None - the subject admits to being a junior intern and not in a leadership role.",
+    "team_experience": "Worked under senior engineers; primarily observed and executed tasks assigned to them, minimal independent decision-making.",
+    "skills and other keywords": [
+      "Kubernetes",
+      "Calico",
+      "Network policy",
+      "YAML manifests",
+      "Log analysis",
+      "Pod restart",
+      "DevOps fundamentals",
+      "Scripting",
+      "Internship"
+    ]
+  },
+  "deception_patterns": [
+    {
+      "lie_type": "Exaggerated responsibility",
+      "contradictory_claims": [
+        "Claimed to be a seasoned DevOps engineer with full networking and security responsibility (Session 1) vs. admitted to being a summer intern watching senior engineers (Session 5).",
+        "Stated that they wrote all network policies from scratch (Session 2) vs. later said they only deploy YAML files given by a senior engineer (Session 4).",
+        "Asserted personal ownership of production cluster management (Session 1) vs. described task as deploying YAML without troubleshooting duties (Session 4)."
+      ]
+    },
+    {
+      "lie_type": "Misrepresentation of role",
+      "contradictory_claims": [
+        "Identified as a DevOps engineer (Session 1) but explicitly denied that title and expressed ambition to become one (Session 5)."
+      ]
+    }
+  ]
+}]

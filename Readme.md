@@ -1,7 +1,8 @@
 ## Samurais Innov8_3: Innov8 3.0
 # Minerva : AI Detective
 
-
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python](https://img.shields.io/badge/python-3.13+-green.svg)
 
 This project analyzes audio testimonies using OpenAI Whisper for transcription and an LLM (Ollama with gpt-oss:20b or Llama 2) for truth extraction and contradiction detection. It processes multiple audio sessions per subject, transcribes them, and summarizes the most likely truth in JSON format.
 
@@ -73,7 +74,7 @@ You can modify settings in `config.py`:
 - Both `ffmpeg` and `ollama` need to be in your PATH
 - Processes all subjects automatically
 - Supports multiple audio formats: mp3, wav, m4a, flac, aac, ogg, wma
-- Run with GPU for faster processing
+- Run with GPU for much faster processing
 
 ---
 
@@ -83,5 +84,9 @@ You can modify settings in `config.py`:
 - [Llama 2](https://ai.meta.com/llama/)
 
 ---
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 **Author:** Priyanshu Raj
